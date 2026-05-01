@@ -74,6 +74,7 @@ Criar mapa com Leaflet.js.
 Permitir cadastrar CTO clicando no mapa.
 Gerar portas automaticamente para cada CTO.
 Criar controle de portas livres, ocupadas, reservadas e com defeito.
+
 Criar cadastro e desenho de rotas de cabos.
 Criar consulta de viabilidade técnica.
 Criar relatórios e exportações.
